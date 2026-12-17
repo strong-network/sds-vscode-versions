@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "name": "Strong IDE 1.150.0",
+      "image_url": "strongnetwork/vscode-init-container:v1.150.0",
+      "vscode_upstream_version": "1.150.0",
+      "release_notes_url": "https://github.com/strong-network/strong-ide-new/commit/9f5a5b36bccfb37c3a4f79ff0758483ef1f7b5cf",
+      "security_level": "none",
+      "tags": [
+        "latest"
+      ],
+      "minimum_sidecar_version": "1.0.0",
+      "sha256": "",
+      "published_at": "2026-12-17T05:54:17Z"
+    },
+    {
       "name": "Strong IDE 1.145.0-sds.1",
       "image_url": "strongnetwork/vscode-init-container:v1.145.0-sds.1",
       "vscode_upstream_version": "1.145.0",
